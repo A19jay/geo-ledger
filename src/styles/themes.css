@@ -1,0 +1,43 @@
+/* Light Theme */
+.light-theme {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f5f7fa;
+  --bg-tertiary: #e8eef5;
+  --text-primary: #1a1a1a;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --border-color: rgba(0, 0, 0, 0.1);
+  --accent-primary: #0066ff;
+  --accent-secondary: #00b4db;
+  --danger: #ff4757;
+  --success: #2ecc71;
+  --warning: #f39c12;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --card-bg: #f9fafb;
+}
+
+/* Dark Theme */
+.dark-theme {
+  --bg-primary: #141b2e;
+  --bg-secondary: #0f1e3a;
+  --bg-tertiary: #1a2a4a;
+  --text-primary: #ffffff;
+  --text-secondary: #e0e6ed;
+  --text-tertiary: #8aa1c0;
+  --border-color: rgba(0, 180, 219, 0.2);
+  --accent-primary: #0066ff;
+  --accent-secondary: #00b4db;
+  --danger: #ff4757;
+  --success: #2ecc71;
+  --warning: #f39c12;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+  --card-bg: rgba(20, 35, 60, 0.8);
+}
+
+body.light-theme {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8eef5 100%) !important;
+}
+
+body.dark-theme {
+  background: linear-gradient(135deg, #0f1e3a 0%, #1a2a4a 100%) !important;
+}
